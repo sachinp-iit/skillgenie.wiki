@@ -2,21 +2,115 @@
 
 > **Autonomous Skill Discovery, Learning, Evolution & Recommendation Framework for Agentic AI**
 
-Welcome to the SkillGenie Wiki.
+Welcome to the official **SkillGenie Wiki**.
 
 SkillGenie is an open-source Python library that enables AI agents to automatically discover, learn, evaluate, evolve, recommend, and manage reusable skills from execution traces.
 
-Instead of manually building workflows for every task, SkillGenie continuously observes successful agent executions and converts them into reusable skills that improve future performance.
+Instead of manually building workflows for every task, SkillGenie continuously observes successful agent executions and converts them into reusable skills that improve future agent performance.
 
-Whether you are building AI agents with LangGraph, LangChain, CrewAI, AutoGen, LlamaIndex, or your own framework, SkillGenie acts as the autonomous skill layer that learns from experience.
+Whether you are building AI agents with LangGraph, LangChain, CrewAI, AutoGen, LlamaIndex, Haystack, Semantic Kernel, or your own framework, SkillGenie becomes the autonomous skill layer that enables continuous learning.
+
+---
+
+# Navigation
+
+## Getting Started
+
+- [[Getting Started]]
+- [[Installation]]
+- [[Configuration]]
+- [[Quick Start]]
+- [[First Skill]]
+
+---
+
+## Core Concepts
+
+- [[Skills]]
+- [[Execution Traces]]
+- [[Skill Learning]]
+- [[Skill Generation]]
+- [[Skill Evaluation]]
+- [[Skill Recommendation]]
+- [[Skill Evolution]]
+- [[Skill Lifecycle]]
+- [[Skill Health]]
+- [[Relationship Graph]]
+
+---
+
+## Framework Integrations
+
+- [[Using with LangGraph]]
+- [[Using with LangChain]]
+- [[Using with CrewAI]]
+- [[Using with AutoGen]]
+- [[Using with LlamaIndex]]
+- [[Using with Haystack]]
+- [[Using with PydanticAI]]
+- [[Using with Semantic Kernel]]
+- [[Custom Framework Integration]]
+
+---
+
+## Developer Guide
+
+- [[Architecture]]
+- [[Project Structure]]
+- [[Database Design]]
+- [[Repository Layer]]
+- [[Core Engine]]
+- [[Embedding Engine]]
+- [[Recommendation Engine]]
+
+---
+
+## API Reference
+
+- [[SkillGenie API]]
+- [[SkillLearner API]]
+- [[SkillEvaluator API]]
+- [[SkillRecommender API]]
+- [[Database API]]
+- [[Configuration API]]
+
+---
+
+## Examples
+
+- [[Basic Example]]
+- [[Learning Skills]]
+- [[Skill Recommendation]]
+- [[Updating Skills]]
+- [[Batch Learning]]
+- [[Custom Skill Generation]]
+
+---
+
+## Operations
+
+- [[Best Practices]]
+- [[Performance Tuning]]
+- [[Troubleshooting]]
+- [[FAQ]]
+
+---
+
+## Community
+
+- [[Roadmap]]
+- [[Contributing]]
+- [[Release Notes]]
 
 ---
 
 # What is SkillGenie?
 
-Modern AI agents repeatedly solve similar problems but rarely remember how they solved them.
+Modern AI agents repeatedly solve similar problems but rarely remember **how** they solved them.
 
-SkillGenie changes this by introducing a persistent skill learning layer.
+Every successful execution is typically discarded after the response is returned.
+
+SkillGenie introduces a persistent skill learning layer that continuously learns from successful executions and converts them into reusable skills.
 
 It continuously:
 
@@ -25,10 +119,11 @@ It continuously:
 - Evaluates skill quality
 - Detects duplicate skills
 - Evolves existing skills
-- Recommends the best skills for new tasks
+- Recommends the best skills
 - Maintains a searchable skill registry
+- Improves future executions
 
-Instead of creating workflows manually, agents become progressively smarter by learning from previous successful executions.
+Instead of manually designing workflows, agents continuously become smarter through experience.
 
 ---
 
@@ -52,9 +147,9 @@ Instead of creating workflows manually, agents become progressively smarter by l
 
 # Supported Frameworks
 
-SkillGenie is designed to work with any Agentic AI framework.
+SkillGenie integrates with any Agentic AI framework.
 
-Current integrations include:
+Official examples are provided for:
 
 - LangGraph
 - LangChain
@@ -112,7 +207,6 @@ Current integrations include:
                   +----------------------+
                   |      AI Agent        |
                   +----------+-----------+
-                             |
                              |
                              ▼
                 +-------------------------+
@@ -191,89 +285,33 @@ pip install -r requirements.txt
 pip install -e .
 ```
 
----
+For complete installation instructions, see:
 
-# Wiki Contents
-
-## Getting Started
-
-- Installation
-- Configuration
-- Quick Start
-- First Skill
+**→ [[Installation]]**
 
 ---
 
-## Concepts
+# Documentation Roadmap
 
-- Skills
-- Execution Traces
-- Skill Learning
-- Skill Evaluation
-- Skill Recommendation
-- Skill Evolution
-- Skill Lifecycle
-- Skill Relationship Graph
+If you are new to SkillGenie, follow these pages in order.
 
----
+1. [[Getting Started]]
+2. [[Installation]]
+3. [[Configuration]]
+4. [[Quick Start]]
+5. [[First Skill]]
+6. [[Skills]]
+7. [[Execution Traces]]
+8. [[Skill Learning]]
+9. [[Using with LangGraph]]
 
-## Framework Integrations
-
-- LangGraph
-- LangChain
-- CrewAI
-- AutoGen
-- LlamaIndex
-- Haystack
-- Microsoft Semantic Kernel
-- PydanticAI
+After these pages you will be ready to integrate SkillGenie into production applications.
 
 ---
 
-## Developer Guide
+# Current Development Status
 
-- Project Architecture
-- Database Design
-- Repository Layer
-- Core Engine
-- Embedding Engine
-- Recommendation Engine
-
----
-
-## API Reference
-
-- SkillGenie
-- SkillLearner
-- SkillEvaluator
-- SkillRecommender
-- Database API
-- Configuration API
-
----
-
-## Examples
-
-- Basic Usage
-- Learning Skills
-- Recommending Skills
-- Updating Skills
-- Custom Integrations
-
----
-
-## Operations
-
-- Best Practices
-- Performance Tuning
-- Troubleshooting
-- Frequently Asked Questions
-
----
-
-# Roadmap
-
-Current development focuses on:
+Current focus:
 
 - Core Engine
 - Skill Learning
@@ -282,7 +320,7 @@ Current development focuses on:
 - Embedding Engine
 - Relationship Graph
 
-Future releases will include:
+Planned:
 
 - Framework Adapters
 - REST API
@@ -295,9 +333,13 @@ Future releases will include:
 
 # Contributing
 
-Contributions, issues, feature requests, and pull requests are welcome.
+We welcome contributions from the community.
 
-Please read the **Contributing** guide before submitting changes.
+Please read:
+
+- [[Contributing]]
+
+before submitting issues or pull requests.
 
 ---
 
@@ -313,6 +355,6 @@ SkillGenie is released under the MIT License.
 
 ---
 
-Continue with the next page:
+## Next Page
 
-**Getting-Started.md**
+➡️ **[[Getting Started]]**
