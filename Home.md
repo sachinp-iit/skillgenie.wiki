@@ -89,6 +89,13 @@ Whether you are building AI agents with LangGraph, LangChain, CrewAI, AutoGen, L
 
 ## Operations
 
+- [[CLI]]
+- [[REST API & Dashboards]]
+- [[MCP Server]]
+- [[Recording Hooks]]
+- [[Benchmarks]]
+- [[Feedback & Drift]]
+- [[Governance]]
 - [[Best Practices]]
 - [[Performance Tuning]]
 - [[Troubleshooting]]
@@ -139,6 +146,11 @@ Instead of manually designing workflows, agents continuously become smarter thro
 - Skill Health Monitoring
 - Skill Relationship Graph
 - Semantic Search
+- Outcome Feedback Loop & Drift Detection
+- Model Context Protocol (MCP) Server & Skill Export
+- Framework Recording Hooks (LangGraph, CrewAI, custom)
+- Benchmark Harness
+- Enterprise Governance (privacy, secret vault, explainability)
 - PostgreSQL + pgvector Support
 - Human Approval Workflow
 - Framework Agnostic
@@ -311,23 +323,25 @@ After these pages you will be ready to integrate SkillGenie into production appl
 
 # Current Development Status
 
-Current focus:
+SkillGenie is **feature complete** and covered by a mock-based test suite
+(**174 tests passing** — no PostgreSQL required to run the tests).
 
-- Core Engine
-- Skill Learning
-- Skill Evaluation
-- Recommendation Engine
-- Embedding Engine
-- Relationship Graph
+Implemented and verified:
 
-Planned:
+- Core Engine (learning, evaluation, recommendation, evolution, lifecycle, health)
+- Embedding Engine (hash, sentence-transformers, OpenRouter; pluggable factory)
+- Relationship Graph Builder
+- CLI (25 subcommands), REST API (36 routes), Admin & Monitor dashboards
+- MCP Server (6 tools) + Skill Export
+- Framework Recording Hooks (LangGraph, CrewAI, custom decorator)
+- Benchmark Harness
+- Outcome Feedback Loop & Drift Detection
+- Enterprise Governance (privacy, data residency, secret vault)
 
-- Framework Adapters
-- REST API
-- CLI
-- Monitoring Dashboard
-- Admin Dashboard
-- Enterprise Features
+Remaining milestones:
+
+1. Live PostgreSQL/pgvector integration testing
+2. Production Release (v0.1.0)
 
 ---
 
