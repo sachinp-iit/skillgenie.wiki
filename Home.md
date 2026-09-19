@@ -39,6 +39,20 @@ Whether you are building AI agents with LangGraph, LangChain, CrewAI, AutoGen, L
 
 ---
 
+## Intelligent & Autonomous Features
+
+- [[Intelligent Features]]
+- [[Compositional Planning]]
+- [[Learned Ranking]]
+- [[Validation Harness]]
+- [[Drift Remediation]]
+- [[Gap Discovery]]
+- [[Marketplace & Exports]]
+- [[Provenance]]
+- [[SkillGenie Arena]]
+
+---
+
 ## Framework Integrations
 
 - [[Using with LangGraph]]
@@ -151,6 +165,14 @@ Instead of manually designing workflows, agents continuously become smarter thro
 - Framework Recording Hooks (LangGraph, CrewAI, custom)
 - Benchmark Harness
 - Enterprise Governance (privacy, secret vault, explainability)
+- Compositional Multi-Skill Planning
+- Learned Recommendation Ranking
+- Skill Validation & Readiness Scoring
+- Autonomous Drift Remediation
+- Gap & Novelty Discovery
+- Skill Marketplace & Claude / OpenAI / MCP Exports
+- Provenance & Explainability Dossiers
+- SkillGenie Arena (battles + ELO leaderboard)
 - PostgreSQL + pgvector Support
 - Human Approval Workflow
 - Framework Agnostic
@@ -324,19 +346,27 @@ After these pages you will be ready to integrate SkillGenie into production appl
 # Current Development Status
 
 SkillGenie is **feature complete** and covered by a mock-based test suite
-(**174 tests passing** — no PostgreSQL required to run the tests).
+(**231 tests passing** — no PostgreSQL required to run the tests).
 
 Implemented and verified:
 
 - Core Engine (learning, evaluation, recommendation, evolution, lifecycle, health)
 - Embedding Engine (hash, sentence-transformers, OpenRouter; pluggable factory)
 - Relationship Graph Builder
-- CLI (25 subcommands), REST API (36 routes), Admin & Monitor dashboards
+- CLI (33 subcommands), REST API (45 routes), Admin & Monitor dashboards
 - MCP Server (6 tools) + Skill Export
 - Framework Recording Hooks (LangGraph, CrewAI, custom decorator)
 - Benchmark Harness
 - Outcome Feedback Loop & Drift Detection
 - Enterprise Governance (privacy, data residency, secret vault)
+- Compositional Planning (`compose` / `execute_plan`)
+- Learned Recommendation Ranking (`ranking.mode`)
+- Skill Validation Harness (`validate`)
+- Autonomous Drift Remediation (`remediate`)
+- Gap & Novelty Discovery (`gaps`)
+- Skill Marketplace & Exports (`export`)
+- Provenance & Explainability (`provenance`)
+- SkillGenie Arena (`arena battle` / `arena rank`)
 
 Remaining milestones:
 

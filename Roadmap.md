@@ -16,13 +16,16 @@ and what is planned next.
   skill generator, duplicate detector.
 - Framework adapters: LangGraph, LangChain, LlamaIndex, Haystack, CrewAI,
   AutoGen, Semantic Kernel, PydanticAI, custom.
-- CLI (25 subcommands), REST API (36 routes), admin + monitor dashboards.
+- CLI (33 subcommands), REST API (45 routes), admin + monitor dashboards.
 - MCP server with 6 tools and skill export.
 - Recording hooks for LangGraph, CrewAI and custom agents.
 - Benchmark harness (A/B, latency + success deltas).
 - Outcome feedback loop with drift detection and explainable health.
 - Enterprise governance: PII redaction, data residency, encrypted secret vault.
-- Mock-based test suite: **174 tests passing** (no PostgreSQL required).
+- **Intelligent features** (all eight): compositional planning, learned
+  ranking, validation harness, drift remediation, gap discovery, marketplace &
+  exports, provenance, and the SkillGenie Arena (battles + ELO).
+- Mock-based test suite: **231 tests passing** (no PostgreSQL required).
 
 ---
 
@@ -47,12 +50,13 @@ and what is planned next.
 - Telemetry anonymization dashboard.
 - Multi-tenant skill registries.
 
-## 4. Intelligence
+## 4. Intelligence (next frontier)
 
 - LLM-assisted skill description refinement.
-- Cross-skill composition and delegation planning.
+- Cross-skill composition and delegation planning at scale.
 - Automatic warm-up benchmark generation from real production traces.
-- Multi-arm bandit recommendation ranking.
+- Arena matches from real production traces instead of simulation.
+- Persist validation reports and write repository-driven provenance.
 
 ---
 

@@ -92,9 +92,22 @@ Interactive OpenAPI docs are available at `GET /docs`.
 
 | Route | Description |
 |-------|-------------|
-| `GET /api/v1/export/{skill_id}` | Export a skill as an MCP tool definition |
+| `GET /api/v1/export/{skill_id}?format=&directory=` | Export a skill (claude / openai / bundle / mcp) |
 | `POST /api/v1/governance/secrets` | Store a secret in the vault |
 | `GET /api/v1/governance/secrets` | List vault secrets |
+
+## Intelligent Features
+
+| Route | Description |
+|-------|-------------|
+| `POST /api/v1/plan` | Compose a multi-skill plan |
+| `POST /api/v1/plan/execute` | Plan, execute and optionally learn |
+| `GET /api/v1/skills/{skill_id}/validate` | Validation verdict + readiness score |
+| `POST /api/v1/skills/{skill_id}/remediate` | Autonomous drift remediation |
+| `GET /api/v1/monitor/gaps` | Gap / novelty / redundancy analysis |
+| `GET /api/v1/skills/{skill_id}/provenance` | Provenance dossier |
+| `POST /api/v1/arena/battle` | Head-to-head skill battle |
+| `GET /api/v1/arena/leaderboard` | Arena ELO leaderboard |
 
 ## Executions, Metrics & Audit
 
@@ -114,6 +127,7 @@ Interactive OpenAPI docs are available at `GET /docs`.
 - [[Feedback & Drift]]
 - [[Governance]]
 - [[Architecture]]
+- [[Intelligent Features]]
 
 ---
 

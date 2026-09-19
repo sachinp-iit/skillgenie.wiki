@@ -11,8 +11,9 @@ the engine.
 usage: skillgenie [-h] [--config CONFIG]
                   {init-db,ingest,learn,learn-all,relearn,list,show,recommend,
                    approve,reject,publish,deprecate,archive,restore,exec,health,
-                   search,api,outcome,drift,failures,explain,export,mcp,
-                   governance,benchmark} ...
+                   search,api,outcome,drift,failures,explain,validate,export,plan,
+                   plan-execute,remediate,gaps,provenance,arena,mcp,governance,
+                   benchmark} ...
 ```
 
 Global options:
@@ -143,9 +144,36 @@ See **→ [[Feedback & Drift]]**.
 | Command | Description |
 |---------|-------------|
 | `mcp [--host H] [--port P]` | Start the MCP server (stdio) |
-| `export <skill-id>` | Export a skill as a standalone MCP tool definition |
+| `export <skill-id> [--format FORMAT] [--output DIR]` | Export a skill (`claude`, `openai`, `bundle`, `mcp`) |
 
-See **→ [[MCP Server]]**.
+See **→ [[Marketplace & Exports]]**.
+
+---
+
+# Intelligent & Autonomous Commands
+
+| Command | Description |
+|---------|-------------|
+| `plan "task" [--top-k N] [--status S]` | Compose a multi-skill plan |
+| `plan-execute "task" [--learn]` | Plan, execute and optionally learn |
+| `validate <skill-id>` | Validation verdict + readiness score (READY / NEEDS_WORK / INVALID) |
+| `remediate <skill-id> [--mode auto\|review] [--force]` | Autonomous drift remediation |
+| `gaps [--category-limit N]` | Gap / novelty / redundancy analysis |
+| `provenance <skill-id>` | Lineage, attribution and explainability dossier |
+| `arena battle "task" --skill-a ID --skill-b ID [--rounds N] [--fail-rate F]` | Head-to-head skill battle |
+| `arena rank` | ELO leaderboard |
+
+```bash
+skillgenie plan "plan a software project"
+skillgenie validate <skill-id>
+skillgenie remediate <skill-id> --mode auto
+skillgenie gaps
+skillgenie provenance <skill-id>
+skillgenie arena battle "research a topic" --skill-a <id> --skill-b <id> --rounds 5
+skillgenie arena rank
+```
+
+See **→ [[Intelligent Features]]**.
 
 ---
 
@@ -199,6 +227,7 @@ skillgenie api --host 0.0.0.0 --port 8000
 - [[Feedback & Drift]]
 - [[Governance]]
 - [[Benchmarks]]
+- [[Intelligent Features]]
 
 ---
 

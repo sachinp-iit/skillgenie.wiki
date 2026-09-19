@@ -216,6 +216,54 @@ Supported log levels:
 
 ---
 
+# Learned Ranking Configuration
+
+Re-ranking of recommended skills is controlled by the `ranking` section.
+
+```json
+{
+    "ranking": {
+        "mode": "hybrid",
+        "fit_weight": 0.50,
+        "bandit_weight": 0.20,
+        "recency_weight": 0.15,
+        "latency_weight": 0.15
+    }
+}
+```
+
+| Setting | Description |
+|---------|-------------|
+| mode | `classic` / `fit` / `bandit` / `learned` / `hybrid` |
+| fit_weight | Weight of the outcome-fit rank in `learned`/`hybrid` modes |
+| bandit_weight | Weight of the bandit (success-pull) rank |
+| recency_weight | Weight of outcome recency (`exp(-days/30)`) |
+| latency_weight | Weight of the latency health score |
+
+Values can also be adjusted at runtime:
+
+```python
+engine.config.set("ranking.mode", "bandit")
+```
+
+---
+
+# Arena Configuration
+
+```json
+{
+    "arena": {
+        "leaderboard_path": "arena.leaderboard.json"
+    }
+}
+```
+
+| Setting | Description |
+|---------|-------------|
+| leaderboard_path | Where ELO ratings and battle counts are persisted |
+
+---
+
 # Development Configuration
 
 Example configuration for local development.
